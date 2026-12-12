@@ -1,0 +1,8 @@
+qvac-wdk-bridge
+Copyright 2026 The qvac-wdk-bridge authors
+
+Licensed under the Apache License, Version 2.0.
+
+This package has no runtime dependencies. It is designed to be used with
+@qvac/sdk (Tether Data, Apache-2.0) and the @tetherto/wdk-* packages
+(Tether Operations, Apache-2.0), which are not bundled.

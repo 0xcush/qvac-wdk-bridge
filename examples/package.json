@@ -1,0 +1,14 @@
+{
+  "name": "qvac-wdk-bridge-examples",
+  "private": true,
+  "type": "module",
+  "description": "Examples and the real QVAC + WDK smoke test for qvac-wdk-bridge. Separate install so the library itself keeps zero dependencies.",
+  "dependencies": {
+    "@qvac/sdk": "0.26.0",
+    "@tetherto/wdk": "1.0.0-beta.24",
+    "@tetherto/wdk-policies": "1.0.0-beta.3",
+    "@tetherto/wdk-wallet-evm": "1.0.0-beta.29",
+    "@x402/fetch": "2.34.0",
+    "@x402/evm": "2.34.0"
+  }
+}

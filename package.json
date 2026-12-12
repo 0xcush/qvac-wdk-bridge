@@ -1,0 +1,52 @@
+{
+  "name": "qvac-wdk-bridge",
+  "version": "0.1.0",
+  "description": "Wallet tools for local models: exposes a WDK account to a QVAC completion loop behind a deterministic policy, a user confirmation and an audit log.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package": "./package.json"
+  },
+  "files": [
+    "src/",
+    "types/",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "example": "node examples/send-to-ana.mjs --scripted",
+    "smoke": "node examples/qvac-wdk-smoke.mjs"
+  },
+  "keywords": [
+    "qvac",
+    "wdk",
+    "wallet",
+    "local-ai",
+    "tool-calling",
+    "x402",
+    "usdt"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@qvac/sdk": ">=0.26.0",
+    "@tetherto/wdk-wallet": ">=1.0.0-beta.28"
+  },
+  "peerDependenciesMeta": {
+    "@qvac/sdk": {
+      "optional": true
+    },
+    "@tetherto/wdk-wallet": {
+      "optional": true
+    }
+  }
+}
